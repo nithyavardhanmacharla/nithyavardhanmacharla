@@ -3,7 +3,7 @@
 -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi%20there,%20I'm%20Macharla%20Nithya%20Vardhan!&fontSize=40&animation=fadeIn" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi%20there,%20I'm%20Nithyavardhan!&fontSize=40&animation=fadeIn" alt="Header" />
 </div>
 
 <h3 align="center">Electrical Engineer & AI/ML Enthusiast ⚡🤖</h3>
